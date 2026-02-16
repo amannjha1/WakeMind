@@ -1,0 +1,7 @@
+{
+  "name": "WakeMind AI",
+  "description": "An intelligent alarm clock for students that ensures you wake up with continuous sound, math challenges, and AI-powered morning briefings for your classes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
